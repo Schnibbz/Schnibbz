@@ -41,6 +41,17 @@ A printed cup for the Waveshare 1.8" round knob used as a VOLTRA remote. The kno
 A ready-to-print Bambu file and an STL. The knob fit is tuned; how well it holds on a rack is new in v1.0 and not tested yet.
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Schnibbz/yeti-grip"><img src="images/ys-card-yeti-grip.png" alt="No. 05, YETI GRIP standing grip trainer for VOLTRA I, red steel frame with knurled grips" width="100%"></a>
+<h3><a href="https://github.com/Schnibbz/yeti-grip">YETI GRIP</a></h3>
+A standing crush-grip trainer loaded by a VOLTRA I. Palms flat on a fixed rest, you curl two rotating knurled grips up to meet it while the VOLTRA pulls the bar down through one plumb rope. Palm rest 30" to 40".
+<br><br>
+One laser-cut plate order, square tube, printed liners in three fits, drill jigs and a 16-page build guide with drawings. Welded, or a bolt-together base that ships in a box. Calculated for 250 lb everyday and 400 lb isometric; not built or load-tested yet.
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 <br>
